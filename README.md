@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @shgutierrez
-- 👀 I’m interested in data science and programming
-- 🌱 I’m currently learning R and Python
+- 👀 I’m interested in data science and data analysis
+- 🌱 I’m always learning
 - 💞️ I’m looking to collaborate on data science projects in any knowledge area
 - 📫 How to reach me: shgutierrez2025@gmail.com
 - 😄 Pronouns: she/her
